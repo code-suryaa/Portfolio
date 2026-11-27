@@ -1,103 +1,163 @@
-# Python Projects
+# Surya Pratap Singh — Developer Portfolio
 
-A collection of Python projects built to learn programming concepts and solve real-world problems.
+A clean, professional, modern portfolio built with HTML, CSS, and JavaScript.
+Glass UI design with a dark premium theme, emerald accent, soft shadows,
+and modern click effects — with a light glass theme option.
 
----
+**Live Site (Vercel):** https://portfolio-surya-codes.vercel.app
 
-## 👋 About
+**Repo:** https://github.com/code-suryaa/Portfolio
 
-I'm a first-year B.Tech CSE (AI & ML) student learning Python through hands-on projects. Each project is designed to practice specific concepts and improve problem-solving skills.
-
-**Status:** 🚀 Currently building  
-**Start Date:** October 2026
-
----
-
-## 📁 Projects
-
-Projects will be added here as they are completed. Each project will have:
-- Complete working code
-- Clear documentation
-- Learning goals and concepts covered
-- Setup and usage instructions
+**Also live on GitHub Pages:** https://code-suryaa.github.io
 
 ---
 
-## 🛠️ Getting Started
+## About
 
-**Requirements:**
-- Python 3.7+
-- Git
+Hi, I'm Surya Pratap Singh — a first-year B.Tech CSE (AI & ML) student at
+Deen Dayal Upadhyaya Gorakhpur University (2026–2030), Gorakhpur, India.
 
-**Clone the repo:**
+Frontend & Backend Developer. I turn curiosity into working software —
+clean interfaces, real APIs, and projects people can actually use.
+My goal is to become industry-ready for product-based companies,
+without skipping the foundations.
+
+---
+
+## Features
+
+- Glass UI (glassmorphism) — frosted glass cards, blur, soft shadows
+- Dark glass theme by default, with a light glass theme toggle
+- Modern click effects — every button lifts on hover and presses on click
+- Hero card with a subtle mouse-tilt effect on desktop
+- Fully responsive — works on mobile, tablet, and desktop
+- Proper spacing and margins on all sections
+- Skills with Practising / Learning / Building status
+- FAQ section at the very bottom
+- No tracking, no cookies for advertising — contact form opens your email app only
+- All external links use HTTPS with `rel="noopener noreferrer"`
+
+---
+
+## Tech Stack
+
+- HTML5
+- CSS3 — Glassmorphism, Flexbox, Grid, Responsive Design
+- JavaScript — Menu, Theme Toggle, Copy Email, Contact Form, Tilt Effect
+- Git & GitHub
+- Vercel for hosting and deployment
+
+## Skills
+
+- **Frontend:** HTML5, CSS3, JavaScript, TypeScript, Responsive Design
+- **Backend:** Python, FastAPI, REST APIs, SQL (Basics)
+- **Languages:** Python, C++, C
+- **Tools:** Git & GitHub, Figma, OOP, DSA (Learning)
+
+---
+
+## Projects
+
+### QueryNest — AI-Powered Document Q&A
+
+Upload a PDF and ask questions in natural language. QueryNest finds the
+answer inside your document and tells you the exact page it came from.
+
+- Tech: FastAPI, Python, Gemini AI, RAG, pypdf, TF-IDF
+- Shipped: Nov 2026
+- Repo: https://github.com/code-suryaa/querynest
+
+### Personal Portfolio
+
+This website. Glass UI, responsive, and built with separate HTML, CSS,
+and JavaScript files so the code is easy to read and learn.
+
+- Live (Vercel): https://portfolio-surya-codes.vercel.app
+- Repo: https://github.com/code-suryaa/Portfolio
+
+### Python Projects
+
+4 projects — Automatic File Organizer, Contact Book, Expense Tracker, Quiz Game.
+
+Repo: https://github.com/code-suryaa/python-projects
+
+### C++ Projects
+
+3 projects — Simple Calculator, Rock Paper Scissors, Student Grade Calculator.
+
+Repo: https://github.com/code-suryaa/cpp-mini-projects
+
+---
+
+## Project Structure
+
+```text
+Portfolio/
+├── index.html   # Structure + content only
+├── style.css    # Glass UI, colours, spacing, mobile rules (commented)
+├── script.js    # Menu, theme, copy email, form, tilt effect (commented)
+├── README.md    # This file
+└── LICENSE      # MIT License
+```
+
+All 3 main files must stay in the same folder. `index.html` links to
+`style.css` and `script.js`.
+
+---
+
+## How to Run Locally
+
+Option 1 — just open the file:
+
+1. Download / clone this repo
+2. Double-click `index.html` — it opens in your browser
+
+Option 2 — with a local server (recommended):
+
 ```bash
-git clone https://github.com/Suryapratap-18/python-projects.git
-cd python-projects
+git clone https://github.com/code-suryaa/Portfolio.git
+cd Portfolio
+python -m http.server 8000
 ```
 
----
-
-## 📚 Learning Path
-
-- ✅ Python fundamentals (variables, loops, functions)
-- ✅ Data structures (lists, dictionaries, sets)
-- ✅ File handling and input/output
-- ✅ Object-oriented programming (OOP)
-- ✅ Working with libraries and APIs
-- ✅ Problem-solving and debugging
+Then open http://localhost:8000 in your browser.
 
 ---
 
-## 📈 Progress Tracker
+## How to Deploy (Vercel)
 
-| Milestone | Status |
-|-----------|--------|
-| Repo setup | ✅ Done |
-| Project 1 | 🚀 In progress |
-| Project 2 | ⏳ Planned |
-| Project 3 | ⏳ Planned |
+This repo is connected directly to Vercel, so it deploys automatically.
 
----
+1. All files (`index.html`, `style.css`, `script.js`, `README.md`)
+   are in the `Portfolio` repo on GitHub
+2. The `Portfolio` repo is connected to Vercel
+3. Every push to the `main` branch redeploys automatically
+4. Live site: https://portfolio-surya-codes.vercel.app
 
-## 📝 Project Structure
-
-```
-python-projects/
-├── project-1-name/
-│   ├── main.py
-│   └── README.md
-├── project-2-name/
-│   ├── main.py
-│   └── README.md
-└── README.md
-```
-
-Each project folder will have its own README with specific instructions.
+To connect it yourself: Vercel → Add New Project → Import
+`code-suryaa/Portfolio` → Deploy. No build command is needed —
+this is a static HTML/CSS/JS site.
 
 ---
 
-## 🎯 Goals
+## Connect With Me
 
-- Build real projects to reinforce learning
-- Write clean, readable code
-- Document work properly
-- Show consistent progress
-
----
-
-## 📞 Connect
-
-- **GitHub:** [Suryapratap-18](https://github.com/Suryapratap-18)
-- **Portfolio:** [surya.codes](https://suryapratap-18.github.io)
+- **GitHub:** https://github.com/code-suryaa
+- **LinkedIn:** https://www.linkedin.com/in/surya-codes/
+- **Instagram:** https://www.instagram.com/code.surya.io/
 - **Email:** codesurya.io@gmail.com
+- **Phone:** +91 63932 83345
+- **Portfolio (Vercel):** https://portfolio-surya-codes.vercel.app
+- **Portfolio (GitHub Pages):** https://code-suryaa.github.io
 
 ---
 
-## 📄 License
+## License
 
-MIT License - see LICENSE file for details
+MIT License — see the `LICENSE` file for details.
 
 ---
 
-**Created by:** Surya Pratap Singh  
-**Last Updated:** October 2026
+**Made with curiosity. Built with consistency.**
+
+© 2026 Surya Pratap Singh
