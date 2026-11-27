@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<!-- ============================================================
+  Surya Pratap Singh — Portfolio (index.html) — GLASS UI
+  ============================================================ -->
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>surya.codes — Surya Pratap Singh | Portfolio</title>
+  <meta name="description" content="Surya Pratap Singh — Frontend & Backend Developer, B.Tech CSE (AI & ML). QueryNest AI Document Q&A, Python and C++ projects." />
+  <meta name="theme-color" content="#070d0b" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <!-- ================= HEADER ================= -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#top">surya.<span>codes</span></a>
+      <nav id="main-nav" class="nav" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#journey">Journey</a>
+        <a href="#contact">Contact</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <div class="header-actions">
+        <button id="theme-btn" class="icon-btn" type="button" aria-label="Switch theme">☀️</button>
+        <a class="btn btn-primary header-cta" href="#contact">Let’s connect</a>
+        <button id="menu-btn" class="icon-btn menu-btn" type="button" aria-label="Open menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ================= HERO =================
+         Spacing fix: .container gives 20px left/right on mobile,
+         32px on desktop — text never touches the edge. -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">● BUILDING SOMETHING NEW</p>
+          <p style="margin:0;font-weight:600;">Hi, I’m Surya Pratap Singh.</p>
+          <p class="hero-role">Frontend &amp; Backend Developer</p>
+          <h1>Learning deeply.<span>Building boldly.</span></h1>
+          <p class="lead">
+            First-year B.Tech CSE (AI &amp; ML) student at DDU Gorakhpur University.
+            I turn curiosity into working software — clean interfaces, real APIs,
+            and projects people can actually use.
+          </p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#projects">View my projects ↓</a>
+            <a class="btn btn-glass" href="https://github.com/code-suryaa" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          </div>
+          <div class="hero-stats">
+            <div><strong>QueryNest</strong><span>AI Document Q&amp;A · Shipped Nov 2026</span></div>
+            <div><strong></strong><span>Python projects</span></div>
+            <div><strong></strong><span>C++ projects</span></div>
+            <div><strong>2026–30</strong><span>B.Tech, DDU Gorakhpur</span></div>
+          </div>
+        </div>
+
+        <div class="glass profile-card" id="tilt-card">
+          <div class="profile-top">
+            <div class="avatar" aria-hidden="true">SP</div>
+            <div>
+              <h3>Surya Pratap Singh</h3>
+              <p>Frontend &amp; Backend Developer · Gorakhpur, India</p>
+              <span class="pill">✦ Building</span>
+            </div>
+          </div>
+          <div class="mini-query">
+            <p class="eyebrow" style="margin-bottom:8px;">QueryNest — Document Q&amp;A</p>
+            <p class="q">“What does page 18 say about RAG?”</p>
+            <p class="a">Answers directly from your PDF, grounded in the source text — not guessed.</p>
+            <small>Source: Page 18 • FastAPI + Gemini AI + RAG</small>
+            <p style="margin:14px 0 0;"><a href="https://github.com/code-suryaa/querynest" target="_blank" rel="noopener noreferrer">View QueryNest on GitHub ↗</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">01 — About</p>
+          <h2>Not there yet. Getting better, every week.</h2>
+          <p class="lead">I’m at the beginning of my engineering journey — and I’m building it with intention. My goal is to become industry-ready for product-based companies, without skipping the foundations.</p>
+        </div>
+        <div class="glass" style="padding:26px;">
+          <p>For me, progress means understanding a concept, putting it to work, and improving it through consistent practice. This portfolio is a living record of that process — frontend and backend fundamentals are now part of my daily work, and I’m using them in real projects like QueryNest.</p>
+          <p style="margin-bottom:0;"><strong style="color:var(--ink);">North star:</strong> “Don’t just learn to code. Learn to build things that matter.”</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SKILLS =================
+         Small logo-type icons, status = Practising / Learning /
+         Building — like the old site. -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">02 — Skills</p>
+          <h2>What I work with.</h2>
+          <p>Honest, current stack — strong foundations I’m practising daily, plus the tools I use to design, build, and ship.</p>
+        </div>
+        <div class="skills-grid">
+          <div class="glass skill-card">
+            <div class="skill-head">
+              <div class="logo-badge" aria-hidden="true">🌐</div>
+              <span class="pill">✦ Building</span>
+            </div>
+            <h3 style="margin-top:16px;">Frontend</h3>
+            <p>Responsive, accessible interfaces that work on mobile and desktop.</p>
+            <div class="tags"><span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">JavaScript</span><span class="tag">TypeScript</span><span class="tag">Responsive Design</span><span class="tag">API Integration</span></div>
+          </div>
+          <div class="glass skill-card">
+            <div class="skill-head">
+              <div class="logo-badge" aria-hidden="true">⚙️</div>
+              <span class="pill">✦ Building</span>
+            </div>
+            <h3 style="margin-top:16px;">Backend</h3>
+            <p>APIs and server logic — the foundation behind QueryNest.</p>
+            <div class="tags"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">REST APIs</span><span class="tag">SQL — Basics</span><span class="tag">Databases — Basics</span></div>
+          </div>
+          <div class="glass skill-card">
+            <div class="skill-head">
+              <div class="logo-badge" aria-hidden="true">🐍</div>
+              <span class="pill">✦ Practising</span>
+            </div>
+            <h3 style="margin-top:16px;">Python</h3>
+            <p>Clean scripts, automation and real apps — 4 projects shipped.</p>
+            <div class="tags"><span class="tag">Python</span><span class="tag">OOP</span><span class="tag">File Handling</span><span class="tag">Automation</span></div>
+          </div>
+          <div class="glass skill-card">
+            <div class="skill-head">
+              <div class="logo-badge" aria-hidden="true">🧠</div>
+              <span class="pill pill--soft">◐ Learning</span>
+            </div>
+            <h3 style="margin-top:16px;">C++ · DSA · Design</h3>
+            <p>Strong fundamentals, problem-solving, and design that looks clean.</p>
+            <div class="tags"><span class="tag">C++</span><span class="tag">C</span><span class="tag">DSA — Learning</span><span class="tag">Git &amp; GitHub</span><span class="tag">Figma</span><span class="tag">AI Tools</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROJECTS =================
+         QueryNest first, then the rest. -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">03 — Projects</p>
+          <h2>Things I’ve built.</h2>
+          <p>QueryNest first — then the Python and C++ work that built the foundations for it, plus this portfolio itself.</p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- QueryNest — first, large -->
+          <article class="glass project-card project-card--wide">
+            <span class="pill">✦ Featured</span>
+            <h3>QueryNest — AI-Powered Document Q&amp;A</h3>
+            <p>Upload a PDF and ask questions in plain, natural language. QueryNest finds the answer inside your document and tells you exactly which page it came from — with FastAPI, Gemini AI and RAG, plus local TF-IDF search when no API key is set. Shipped Nov 2026.</p>
+            <div class="tags"><span class="tag">FastAPI</span><span class="tag">Python</span><span class="tag">Gemini AI</span><span class="tag">RAG</span><span class="tag">pypdf</span><span class="tag">HTML / CSS / JS</span></div>
+            <div class="project-links">
+              <a href="https://github.com/code-suryaa/querynest" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a>
+            </div>
+            <p class="project-meta">github.com/code-suryaa/querynest · Tested with pytest</p>
+          </article>
+
+          <!-- Portfolio -->
+          <article class="glass project-card">
+            <h3>Personal Portfolio</h3>
+            <p>This website. Glass UI, responsive, accessible — built with separate HTML, CSS and JavaScript files so the code is easy to read. Deployed on GitHub Pages.</p>
+            <div class="tags"><span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">JavaScript</span><span class="tag">GitHub Pages</span></div>
+            <div class="project-links">
+              <a href="https://code-suryaa.github.io" target="_blank" rel="noopener noreferrer">Live site ↗</a>
+              <a href="https://github.com/code-suryaa/code-suryaa.github.io" target="_blank" rel="noopener noreferrer">View repo ↗</a>
+            </div>
+          </article>
+
+          <!-- Python — 4 projects -->
+          <article class="glass project-card">
+            <h3>Python Projects</h3>
+            <p>Practice utilities that solve real, small problems — file organisation, contacts, expenses and quizzes.</p>
+            <div class="mini-list">
+              <div class="mini-item">
+                <h4>Automatic File Organizer</h4>
+                <p>Sorts files by type into folders. OS module + file handling.</p>
+                <a href="https://github.com/code-suryaa/python-projects/tree/main/Automatic%20File%20Organizer" target="_blank" rel="noopener noreferrer">Open folder ↗</a>
+              </div>
+              <div class="mini-item">
+                <h4>Contact Book</h4>
+                <p>Add, view, search and manage contacts. CRUD + data structures.</p>
+                <a href="https://github.com/code-suryaa/python-projects/tree/main/Contact%20Book" target="_blank" rel="noopener noreferrer">Open folder ↗</a>
+              </div>
+              <div class="mini-item">
+                <h4>Expense Tracker</h4>
+                <p>Record and organise daily expenses. Data handling + files.</p>
+                <a href="https://github.com/code-suryaa/python-projects/tree/main/Expense-Tracker" target="_blank" rel="noopener noreferrer">Open folder ↗</a>
+              </div>
+              <div class="mini-item">
+                <h4>Quiz Game</h4>
+                <p>Interactive Q&amp;A with answer checking and score tracking.</p>
+                <a href="https://github.com/code-suryaa/python-projects/tree/main/Quiz%20Game" target="_blank" rel="noopener noreferrer">Open folder ↗</a>
+              </div>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/code-suryaa/python-projects" target="_blank" rel="noopener noreferrer">View Python repo ↗</a>
+            </div>
+          </article>
+
+          <!-- C++ — 3 projects -->
+          <article class="glass project-card">
+            <h3>C++ Mini Projects</h3>
+            <p>Console apps that turn logic, syntax and core C++ into hands-on practice.</p>
+            <div class="mini-list">
+              <div class="mini-item">
+                <h4>Simple Calculator</h4>
+                <p>Basic arithmetic with control flow and functions.</p>
+                <a href="https://github.com/code-suryaa/cpp-mini-projects/blob/main/SimpleCalculator.cpp" target="_blank" rel="noopener noreferrer">View code ↗</a>
+              </div>
+              <div class="mini-item">
+                <h4>Rock Paper Scissors</h4>
+                <p>Classic game with random choices and score logic.</p>
+                <a href="https://github.com/code-suryaa/cpp-mini-projects/blob/main/RockPaperScissors.cpp" target="_blank" rel="noopener noreferrer">View code ↗</a>
+              </div>
+              <div class="mini-item">
+                <h4>Student Grade Calculator</h4>
+                <p>Calculates grades from marks, with structured logic.</p>
+                <a href="https://github.com/code-suryaa/cpp-mini-projects/blob/main/StudentGradeCalculator.cpp" target="_blank" rel="noopener noreferrer">View code ↗</a>
+              </div>
+              <div class="mini-item">
+                <h4>More coming soon</h4>
+                <p>New C++ practice projects as I keep learning DSA.</p>
+                <a href="https://github.com/code-suryaa/cpp-mini-projects" target="_blank" rel="noopener noreferrer">View C++ repo ↗</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= JOURNEY ================= -->
+    <section id="journey" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">04 — Journey</p>
+          <h2>Learn. Build. Improve. Repeat.</h2>
+        </div>
+        <ol class="timeline">
+          <li class="glass"><time>2026 – 2030</time><div><h3>B.Tech · CSE (AI &amp; ML) — DDU Gorakhpur University</h3><p>First year, first semester. Focus: foundations, DSA and software development.</p></div></li>
+          <li class="glass"><time>2026</time><div><h3>Harvard CS50P — Python</h3><p>Self-paced, non-certificate. Functions, exceptions, file I/O, libraries, unit testing and OOP basics.</p></div></li>
+          <li class="glass"><time>2026</time><div><h3>Frontend &amp; Backend — in daily use</h3><p>HTML, CSS, JavaScript, TypeScript, FastAPI and REST APIs — now used in real projects.</p></div></li>
+          <li class="glass"><time>Nov 2026</time><div><h3>Shipped QueryNest</h3><p>AI document Q&amp;A with FastAPI, Gemini AI and RAG — my most complete build so far.</p></div></li>
+          <li class="glass"><time>Next</time><div><h3>System design, internships &amp; hackathons</h3><p>Move from isolated concepts toward real, usable products — and keep practising DSA daily.</p></div></li>
+        </ol>
+        <p style="margin-top:24px;"><strong style="color:var(--ink);">Education:</strong> B.Tech CSE (AI &amp; ML), DDU Gorakhpur University, 2026–2030</p>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section id="contact" class="section">
+      <div class="container contact-grid">
+        <div>
+          <p class="eyebrow">05 — Contact</p>
+          <h2>Let’s build what’s next.</h2>
+          <p>A project idea, a learning resource, or a chance to collaborate? I’m always open to a thoughtful conversation.</p>
+          <div style="margin-top:20px; display:flex; gap:12px; flex-wrap:wrap;">
+            <button id="copy-email-btn" class="btn btn-glass" type="button">⧉ Copy email</button>
+            <a class="btn btn-primary" href="mailto:codesurya.io@gmail.com">Email me ↗</a>
+          </div>
+          <ul class="contact-list">
+            <li><a href="https://github.com/code-suryaa" target="_blank" rel="noopener noreferrer"><span>GitHub</span><small>code-suryaa ↗</small></a></li>
+            <li><a href="https://www.linkedin.com/in/surya-codes/" target="_blank" rel="noopener noreferrer"><span>LinkedIn</span><small>surya-codes ↗</small></a></li>
+            <li><a href="https://www.instagram.com/code.surya.io/" target="_blank" rel="noopener noreferrer"><span>Instagram</span><small>@code.surya.io ↗</small></a></li>
+            <li><a href="mailto:codesurya.io@gmail.com"><span>Email</span><small>codesurya.io@gmail.com ↗</small></a></li>
+            <li><a href="tel:+916393283345"><span>Phone</span><small>+91 63932 83345 ↗</small></a></li>
+          </ul>
+        </div>
+
+        <form id="contact-form" class="glass contact-form">
+          <h3 style="margin:0;">Send a quick message</h3>
+          <p style="margin:0; font-size:14px;">This opens your email app — nothing is stored on this website.</p>
+          <div>
+            <label for="sender-name">Your name</label>
+            <input id="sender-name" type="text" required placeholder="e.g. Rahul Sharma" autocomplete="name" />
+          </div>
+          <div>
+            <label for="sender-topic">Topic</label>
+            <select id="sender-topic">
+              <option>Project Collaboration</option>
+              <option>Internship / Opportunity</option>
+              <option>Hackathon / Learning</option>
+              <option>Just Saying Hello</option>
+            </select>
+          </div>
+          <div>
+            <label for="sender-msg">Message</label>
+            <textarea id="sender-msg" rows="4" required placeholder="Hey Surya, loved your portfolio! Let’s connect about…"></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit">Prepare email draft ↗</button>
+          <small>By sending, you share only what you type, with Surya, via your own email.</small>
+        </form>
+      </div>
+    </section>
+
+    <!-- ================= FAQ — LAST SECTION =================
+         FAQ stays at the very bottom, just before the footer. -->
+    <section id="faq" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">06 — FAQ</p>
+          <h2>Questions, answered.</h2>
+          <p>For recruiters, developers and friends who want the short version.</p>
+        </div>
+        <div class="faq-list">
+          <details>
+            <summary>Are you open to internships or hackathons?</summary>
+            <p>Yes — I’m open to software internships, hackathons and learning collaborations, especially in Python, backend and web development. Email me with the details.</p>
+          </details>
+          <details>
+            <summary>What is QueryNest, and can I try it?</summary>
+            <p>QueryNest is my AI document Q&amp;A app. Upload a PDF, ask a question in natural language, and get an answer with the exact page reference. The code and setup steps are on GitHub — run it locally with FastAPI, or add a Gemini API key for AI answers.</p>
+          </details>
+          <details>
+            <summary>What are you learning now?</summary>
+            <p>DSA and system design, while building with frontend, Python and backend every week. Frontend and backend fundamentals are now part of my daily work — I’m deepening them through real projects.</p>
+          </details>
+          <details>
+            <summary>How do I run your Python or C++ projects?</summary>
+            <p>Each repo has a README. For Python: clone python-projects, open a project folder and run its Python file. For C++: open the .cpp file and compile/run it with g++ or your IDE.</p>
+          </details>
+          <details>
+            <summary>How can I contact you fastest?</summary>
+            <p>Email — codesurya.io@gmail.com — is fastest. You can also find me on GitHub, LinkedIn and Instagram in the Contact section above.</p>
+          </details>
+          <details>
+            <summary>Does this website collect my data?</summary>
+            <p>No. This site has no tracking, no cookies for advertising, and the contact form does not send data to a server — it only opens your own email app. All external links use HTTPS.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>surya.codes</strong> — © <span id="year">2026</span> Surya Pratap Singh</p>
+      <p>Glass UI · Responsive &amp; secure · No tracking · All links use HTTPS</p>
+      <p><a href="#top">Back to top ↑</a> · <a href="https://github.com/code-suryaa/querynest" target="_blank" rel="noopener noreferrer">QueryNest ↗</a></p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
