@@ -158,6 +158,7 @@ MIT License — see the `LICENSE` file for details.
 
 ---
 
+
 **Made with curiosity. Built with consistency.**
 
 © 2026 Surya Pratap Singh
