@@ -1,8 +1,8 @@
 # Surya Pratap Singh — Developer Portfolio
 
 A clean, professional, modern portfolio built with HTML, CSS, and JavaScript.
-Glass UI design with a dark premium theme, emerald accent, soft shadows,
-and modern click effects — with a light glass theme option.
+iOS & macOS-inspired **Liquid Glass** design with specular rim lighting, living
+ambient gradients, tactile spring animations, and dual dark/light glass themes.
 
 **Live Site (Vercel):** https://portfolio-surya-codes.vercel.app
 
@@ -26,15 +26,15 @@ without skipping the foundations.
 
 ## Features
 
-- Glass UI (glassmorphism) — frosted glass cards, blur, soft shadows
-- Dark glass theme by default, with a light glass theme toggle
-- Modern click effects — every button lifts on hover and presses on click
-- Hero card with a subtle mouse-tilt effect on desktop
-- Fully responsive — works on mobile, tablet, and desktop
-- Proper spacing and margins on all sections
-- Skills with Practising / Learning / Building status
-- FAQ section at the very bottom
-- No tracking, no cookies for advertising — contact form opens your email app only
+- **Liquid Glass UI** — optical frosted blur, directional specular rim bevels, and cursor-reactive lighting
+- **Floating macOS / iOS navigation** — capsule navbar with a sliding glass pill indicator and mobile control sheet
+- **Dual Dark & Light glass themes** — iOS-style segmented theme switch with persisted preference
+- **Interactive QueryNest widget** — live RAG, offline TF-IDF, and tech stack preview tabs inside a macOS window card
+- **Segmented project filtering** — filter between All, AI & Web, Python, and C++ projects
+- **Fully responsive** — tailored spacing and bento grids across mobile, tablet, and desktop
+- **Skills with Practising / Learning / Building status** and iOS squircle icon badges
+- **FAQ section** at the bottom with smooth glass accordions
+- **Privacy-first** — no tracking, no advertising cookies, and a `mailto:` contact composer
 - All external links use HTTPS with `rel="noopener noreferrer"`
 
 ---
@@ -42,8 +42,8 @@ without skipping the foundations.
 ## Tech Stack
 
 - HTML5
-- CSS3 — Glassmorphism, Flexbox, Grid, Responsive Design
-- JavaScript — Menu, Theme Toggle, Copy Email, Contact Form, Tilt Effect
+- CSS3 — Liquid Glass materials, masked specular borders, Flexbox, Grid, Responsive Design
+- JavaScript — Sliding nav pill, segmented filters, specular cursor tracking, theme toggle, QueryNest preview, copy email, contact form
 - Git & GitHub
 - Vercel for hosting and deployment
 
@@ -69,8 +69,8 @@ answer inside your document and tells you the exact page it came from.
 
 ### Personal Portfolio
 
-This website. Glass UI, responsive, and built with separate HTML, CSS,
-and JavaScript files so the code is easy to read and learn.
+This website. iOS & macOS Liquid Glass UI, responsive, and built with separate HTML,
+CSS, and JavaScript files so the code is easy to read and deploy.
 
 - Live (Vercel): https://portfolio-surya-codes.vercel.app
 - Repo: https://github.com/code-suryaa/Portfolio
