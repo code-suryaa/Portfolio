@@ -52,6 +52,6 @@ Deployed on **Vercel**.
 
 <div align="center">
 
-*© 2026 Surya Pratap Singh — Built with passion in Gorakhpur, India 🇮🇳*
+*© 2026 Surya Pratap Singh *
 
 </div>
